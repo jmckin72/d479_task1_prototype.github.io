@@ -1,0 +1,37 @@
+body{
+    background-color: skyblue;
+    color: black;
+    font-size: larger;
+}
+
+header a {
+    color: white;
+    background-color: cornflowerblue;
+    text-decoration: none;
+    padding: 12px;
+    padding-top: 20px;
+    margin-right: 3px;
+    height: 80px;
+    border: solid blue 2px;
+    border-radius: 25%;
+    position: relative;
+}
+
+header a:hover {
+    color: cornflowerblue;
+    background-color: white;
+}
+
+hr {
+    border: 2px dashed darkblue;
+}
+
+div.segment {
+    border: 2px solid darkblue;
+    padding: 4px;
+    width: 500px;
+    min-height: 400px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 4px;
+}
